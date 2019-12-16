@@ -32,6 +32,6 @@ This document is covering the AWS Penetration testing test cases collected from 
 30. Redshift User Activity L4 Logging Not Enabled
 31. Elastic Load Balancer Access L5 Logs Not Enabled
 32. EC2 Termination Protection I1 Is Disabled
-
+33. EC2 SSRF Vulnerability 
 
 Credit to RhinoSecurityLabs for creating such good resources for the AWS penetration testing. 
